@@ -3,5 +3,5 @@ export function RemoveItems(){
     localStorage.removeItem('joueur2');
     localStorage.removeItem('ScoreJ1');
     localStorage.removeItem('ScoreJ2');
-    window.location.href = '/'
+    window.location.href = '/DefiKoura'
 }
