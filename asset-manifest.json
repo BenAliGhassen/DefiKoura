@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/DefiKoura/static/css/main.3ef2b511.css",
-    "main.js": "/DefiKoura/static/js/main.176154d6.js",
+    "main.js": "/DefiKoura/static/js/main.20e0242a.js",
     "static/js/453.7c0f6ab5.chunk.js": "/DefiKoura/static/js/453.7c0f6ab5.chunk.js",
     "static/media/30 Second Ticking Countdown Timer With Alarm.mp3": "/DefiKoura/static/media/30 Second Ticking Countdown Timer With Alarm.92019c8920131c7bad37.mp3",
     "static/media/Correct Sound Effect  Bgm & Sound Effect.mp3": "/DefiKoura/static/media/Correct Sound Effect  Bgm & Sound Effect.04bb42db2497bf328063.mp3",
@@ -12,11 +12,11 @@
     "static/media/arbitre.png": "/DefiKoura/static/media/arbitre.55f7c1a93de3b43677e1.png",
     "index.html": "/DefiKoura/index.html",
     "main.3ef2b511.css.map": "/DefiKoura/static/css/main.3ef2b511.css.map",
-    "main.176154d6.js.map": "/DefiKoura/static/js/main.176154d6.js.map",
+    "main.20e0242a.js.map": "/DefiKoura/static/js/main.20e0242a.js.map",
     "453.7c0f6ab5.chunk.js.map": "/DefiKoura/static/js/453.7c0f6ab5.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.3ef2b511.css",
-    "static/js/main.176154d6.js"
+    "static/js/main.20e0242a.js"
   ]
 }
