@@ -41,6 +41,7 @@ useEffect(()=>{
     { col1: 2, col2: 5 },
     { col1: 3, col2: "." }
 ])
+// eslint-disable-next-line react-hooks/exhaustive-deps
 },[Qnumber])
 
 

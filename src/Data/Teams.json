@@ -9,7 +9,7 @@
         "title": "SV Zulte-Waregem"
     },
     {
-        "title": "Sporting Lokeren"
+        "title": "Sporting CP"
     },
     {
         "title": "KSV Cercle Brugge"
@@ -27,7 +27,7 @@
         "title": "FCV Dender EH"
     },
     {
-        "title": "Standard de Li\u00e8ge"
+        "title": "Standard de Liège"
     },
     {
         "title": "KV Mechelen"
@@ -51,7 +51,7 @@
         "title": "KVC Westerlo"
     },
     {
-        "title": "Sporting Charleroi"
+        "title": "Sporting CP"
     },
     {
         "title": "Sint-Truidense VV"
@@ -81,7 +81,7 @@
         "title": "Newcastle United"
     },
     {
-        "title": "Arsenal"
+        "title": "Arsenal FC"
     },
     {
         "title": "West Bromwich Albion"
@@ -90,7 +90,7 @@
         "title": "Sunderland"
     },
     {
-        "title": "Liverpool"
+        "title": "Liverpool FC"
     },
     {
         "title": "West Ham United"
@@ -129,7 +129,7 @@
         "title": "Fulham"
     },
     {
-        "title": "Chelsea"
+        "title": "Chelsea FC"
     },
     {
         "title": "Portsmouth"
@@ -225,7 +225,7 @@
         "title": "Olympique de Marseille"
     },
     {
-        "title": "FC Sochaux-Montb\u00e9liard"
+        "title": "FC Sochaux-Montbéliard"
     },
     {
         "title": "Grenoble Foot 38"
@@ -234,13 +234,13 @@
         "title": "Valenciennes FC"
     },
     {
-        "title": "AS Saint-\u00c9tienne"
+        "title": "AS Saint-Étienne"
     },
     {
         "title": "RC Lens"
     },
     {
-        "title": "Montpellier H\u00e9rault SC"
+        "title": "Montpellier Hérault SC"
     },
     {
         "title": "US Boulogne Cote D'Opale"
@@ -255,7 +255,7 @@
         "title": "AC Ajaccio"
     },
     {
-        "title": "\u00c9vian Thonon Gaillard FC"
+        "title": "Évian Thonon Gaillard FC"
     },
     {
         "title": "Dijon FCO"
@@ -303,7 +303,7 @@
         "title": "VfL Wolfsburg"
     },
     {
-        "title": "1. FC K\u00f6ln"
+        "title": "1. FC Köln"
     },
     {
         "title": "Eintracht Frankfurt"
@@ -324,7 +324,7 @@
         "title": "TSG 1899 Hoffenheim"
     },
     {
-        "title": "Borussia M\u00f6nchengladbach"
+        "title": "Borussia Mönchengladbach"
     },
     {
         "title": "VfB Stuttgart"
@@ -339,7 +339,7 @@
         "title": "SC Freiburg"
     },
     {
-        "title": "1. FC N\u00fcrnberg"
+        "title": "1. FC Nürnberg"
     },
     {
         "title": "1. FSV Mainz 05"
@@ -354,10 +354,10 @@
         "title": "FC Augsburg"
     },
     {
-        "title": "Fortuna D\u00fcsseldorf"
+        "title": "Fortuna Düsseldorf"
     },
     {
-        "title": "SpVgg Greuther F\u00fcrth"
+        "title": "SpVgg Greuther Fürth"
     },
     {
         "title": "Eintracht Braunschweig"
@@ -399,7 +399,7 @@
         "title": "Fiorentina"
     },
     {
-        "title": "Juventus"
+        "title": "Juventus FC"
     },
     {
         "title": "AC Milan"
@@ -408,16 +408,16 @@
         "title": "Bologna"
     },
     {
-        "title": "Roma"
+        "title": "AS Roma"
     },
     {
-        "title": "Napoli"
+        "title": "SSC Napoli"
     },
     {
         "title": "Sampdoria"
     },
     {
-        "title": "Inter"
+        "title": "Inter Milan"
     },
     {
         "title": "Torino"
@@ -483,7 +483,7 @@
         "title": "Willem II"
     },
     {
-        "title": "Ajax"
+        "title": "Ajax Amsterdam"
     },
     {
         "title": "N.E.C."
@@ -495,13 +495,13 @@
         "title": "FC Utrecht"
     },
     {
-        "title": "PSV"
+        "title": "PSV Eindhoven"
     },
     {
         "title": "Heracles Almelo"
     },
     {
-        "title": "Feyenoord"
+        "title": "Feyenoord Rotterdam"
     },
     {
         "title": "Sparta Rotterdam"
@@ -543,7 +543,7 @@
         "title": "FC Dordrecht"
     },
     {
-        "title": "Wis\u0142a Krak\u00f3w"
+        "title": "Wisła Kraków"
     },
     {
         "title": "Polonia Bytom"
@@ -552,7 +552,7 @@
         "title": "Polonia Bytom"
     },
     {
-        "title": "Ruch Chorz\u00f3w"
+        "title": "Ruch Chorzów"
     },
     {
         "title": "Legia Warszawa"
@@ -561,28 +561,28 @@
         "title": "P. Warszawa"
     },
     {
-        "title": "\u015al\u0105sk Wroc\u0142aw"
+        "title": "Śląsk Wrocław"
     },
     {
-        "title": "Lechia Gda\u0144sk"
+        "title": "Lechia Gdańsk"
     },
     {
-        "title": "Widzew \u0141\u00f3d\u017a"
+        "title": "Widzew Łódź"
     },
     {
-        "title": "Odra Wodzis\u0142aw"
+        "title": "Odra Wodzisław"
     },
     {
-        "title": "Lech Pozna\u0144"
+        "title": "Lech Poznań"
     },
     {
-        "title": "GKS Be\u0142chat\u00f3w"
+        "title": "GKS Bełchatów"
     },
     {
         "title": "Arka Gdynia"
     },
     {
-        "title": "Jagiellonia Bia\u0142ystok"
+        "title": "Jagiellonia Białystok"
     },
     {
         "title": "Piast Gliwice"
@@ -594,22 +594,22 @@
         "title": "Korona Kielce"
     },
     {
-        "title": "Zag\u0142\u0119bie Lubin"
+        "title": "Zagłębie Lubin"
     },
     {
-        "title": "Widzew \u0141\u00f3d\u017a"
+        "title": "Widzew Łódź"
     },
     {
-        "title": "Podbeskidzie Bielsko-Bia\u0142a"
+        "title": "Podbeskidzie Bielsko-Biała"
     },
     {
-        "title": "Pogo\u0144 Szczecin"
+        "title": "Pogoń Szczecin"
     },
     {
         "title": "Zawisza Bydgoszcz"
     },
     {
-        "title": "G\u00f3rnik \u0141\u0119czna"
+        "title": "Górnik Łęczna"
     },
     {
         "title": "Termalica Bruk-Bet Nieciecza"
@@ -627,13 +627,13 @@
         "title": "Trofense"
     },
     {
-        "title": "Vit\u00f3ria Guimar\u00e3es"
+        "title": "Vitória Guimarães"
     },
     {
-        "title": "Vit\u00f3ria Set\u00fabal"
+        "title": "Vitória Setúbal"
     },
     {
-        "title": "FC Pa\u00e7os de Ferreira"
+        "title": "FC Paços de Ferreira"
     },
     {
         "title": "SC Braga"
@@ -642,7 +642,7 @@
         "title": "Amadora"
     },
     {
-        "title": "Acad\u00e9mica de Coimbra"
+        "title": "Académica de Coimbra"
     },
     {
         "title": "Rio Ave FC"
@@ -651,19 +651,19 @@
         "title": "SL Benfica"
     },
     {
-        "title": "Leix\u00f5es SC"
+        "title": "Leixões SC"
     },
     {
         "title": "CD Nacional"
     },
     {
-        "title": "Naval 1\u00b0 de Maio"
+        "title": "Naval 1° de Maio"
     },
     {
-        "title": "CS Mar\u00edtimo"
+        "title": "CS Marítimo"
     },
     {
-        "title": "Uni\u00e3o de Leiria, SAD"
+        "title": "União de Leiria, SAD"
     },
     {
         "title": "S.C. Olhanense"
@@ -765,16 +765,16 @@
         "title": "Villarreal"
     },
     {
-        "title": "RC Deportivo de La Coru\u00f1a"
+        "title": "RC Deportivo de La Coruña"
     },
     {
-        "title": "Real Madrid"
+        "title": "Real Madrid CF"
     },
     {
         "title": "CD Numancia"
     },
     {
-        "title": "FC Barcelone"
+        "title": "FC Barcelona"
     },
     {
         "title": "Racing Santander"
@@ -783,13 +783,13 @@
         "title": "Sevilla FC"
     },
     {
-        "title": "Real Sporting de Gij\u00f3n"
+        "title": "Sporting CP"
     },
     {
         "title": "Getafe "
     },
     {
-        "title": "Real Betis Balompi\u00e9"
+        "title": "Real Betis Balompié"
     },
     {
         "title": "RC Recreativo"
@@ -804,13 +804,13 @@
         "title": "Athletic Club de Bilbao"
     },
     {
-        "title": "UD Almer\u00eda"
+        "title": "UD Almería"
     },
     {
-        "title": "Atl\u00e9tico Madrid"
+        "title": "Atlético Madrid"
     },
     {
-        "title": "M\u00e1laga "
+        "title": "Málaga "
     },
     {
         "title": "Xerez Club Deportivo"
@@ -822,7 +822,7 @@
         "title": "CD Tenerife"
     },
     {
-        "title": "H\u00e9rcules Club de F\u00fatbol"
+        "title": "Hércules Club de Fútbol"
     },
     {
         "title": "Levante UD"
@@ -846,13 +846,13 @@
         "title": "SD Eibar"
     },
     {
-        "title": "C\u00f3rdoba "
+        "title": "Córdoba "
     },
     {
         "title": "UD Las Palmas"
     },
     {
-        "title": "Grasshopper Club Z\u00fcrich"
+        "title": "Grasshopper Club Zürich"
     },
     {
         "title": "AC Bellinzona"
@@ -876,10 +876,10 @@
         "title": "FC Vaduz"
     },
     {
-        "title": "Neuch\u00e2tel Xamax"
+        "title": "Neuchâtel Xamax"
     },
     {
-        "title": "FC Z\u00fcrich"
+        "title": "FC Zürich"
     },
     {
         "title": "FC St. Gallen"
@@ -895,5 +895,52 @@
     },
     {
         "title": "Lugano"
-    }
+    },
+    { "title": "England" },
+{ "title": "Germany" },
+{ "title": "Spain" },
+{ "title": "Italy" },
+{ "title": "France" },
+{ "title": "Portugal" },
+{ "title": "Netherlands" },
+{ "title": "Belgium" },
+{ "title": "Croatia" },
+{ "title": "Sweden" },
+{ "title": "Poland" },
+{ "title": "Russia" },
+{ "title": "Switzerland" },
+{ "title": "Austria" },
+{ "title": "Denmark" },
+{ "title": "Turkey" },
+{ "title": "Serbia" },
+{ "title": "Ukraine" },
+{ "title": "Brazil" },
+{ "title": "Argentina" },
+{ "title": "Uruguay" },
+{ "title": "Colombia" },
+{ "title": "Chile" },
+{ "title": "Paraguay" },
+{ "title": "Peru" },
+{ "title": "Ecuador" },
+{ "title": "Nigeria" },
+{ "title": "Cameroon" },
+{ "title": "Egypt" },
+{ "title": "Ghana" },
+{ "title": "Ivory Coast" },
+{ "title": "Senegal" },
+{ "title": "Morocco" },
+{ "title": "Algeria" },
+{ "title": "Tunisia" },
+{ "title": "South Africa" },
+{ "title": "Mexico" },
+{ "title": "United States" },
+{ "title": "Canada" },
+{ "title": "Jamaica" },
+{ "title": "Panama" },
+{ "title": "Japan" },
+{ "title": "South Korea" },
+{ "title": "Iran" },
+{ "title": "Australia" },
+{ "title": "Saudi Arabia" },
+{ "title": "New Zealand" }
 ]
