@@ -15,7 +15,7 @@ function App() {
       
       <Routes>
 
-      <Route path='/' element={<Home/>}/>
+      <Route path='/DefiKoura' element={<Home/>}/>
       <Route path='/Register' element={<PageOne/>} />
       <Route path='/RoundOne' element={<RoundOne/>} />
       <Route path='/RoundTwo' element={<RoundTwo/>} />
