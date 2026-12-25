@@ -5,21 +5,35 @@ import NavBarComp from '../../Components/NavBarComponent/NavBarComp';
 import ButtonComp from '../../Components/ButtonComponent/ButtonComp';
 import VersusComp from '../../Components/VersusComponent/VersusComp';
 import FieldComp from '../../Components/TextFieldsComponent/FieldComp';
+import { getMode } from '../../Data/Modes';
+import { useLang } from '../../Data/Lang';
+import { useTheme } from '../../Functions/useTheme';
 import './PageOneCss.css'
 
 function PageOne() {
 
 const navigate = useNavigate();
+const mode = getMode()
+const { t } = useLang()
+useTheme(mode.id)
 const [joueur1, setJoueur1] = useState("")
 const [joueur2, setJoueur2] = useState("")
-localStorage.setItem("joueur1",joueur1)
-localStorage.setItem("joueur2",joueur2)
+const ready = joueur1.trim() !== "" && joueur2.trim() !== ""
+
+const startMatch = () => {
+  localStorage.setItem("joueur1", joueur1.trim())
+  localStorage.setItem("joueur2", joueur2.trim())
+  localStorage.removeItem("ScoreJ1")
+  localStorage.removeItem("ScoreJ2")
+  navigate(mode.first)
+}
 
 
 
   return (
     <div className='pageOne'>
       <NavBarComp />
+      <h2 className='text-center text-white mt-4'>{mode.icon} {t.modes[mode.id].title}</h2>
 
       <div className="d-flex justify-content-between flex-wrap px-3 py-2 mt-5">
         <div className='mx-auto'>
@@ -39,9 +53,9 @@ localStorage.setItem("joueur2",joueur2)
 
       <div className="text-center mt-4">
         {
-          joueur1.length > 0 && joueur2.length > 0 ? <ButtonComp
-          text="jouer"
-          onClick={() => navigate('/RoundOne')}
+          ready ? <ButtonComp
+          text={t.start}
+          onClick={startMatch}
         /> : 
         ""
         }

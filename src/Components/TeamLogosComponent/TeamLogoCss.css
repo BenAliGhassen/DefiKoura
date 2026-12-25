@@ -1,0 +1,25 @@
+.teamLogo{
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+.logoCredit{
+  font-size: 12px;
+  text-align: center;
+  opacity: 0.8;
+}
+.logoCredit a{
+  color: inherit;
+}
+.teamName{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 100px;
+  height: 100px;
+  padding: 0 10px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.2);
+  font-weight: bold;
+  text-align: center;
+}

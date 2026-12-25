@@ -1,17 +1,15 @@
-// Replace with your Football-Data.org API key
-const API_KEY = "835f2d54426541719c94b847649cb36f";
-
 /**
  * Fetch all teams for a given competition (league) and return a map: team name -> logo URL
  * @param {string} competitionCode - e.g., "PL" for Premier League
+ * @param {string} apiKey - never write it in the code: this repository is public
  * @returns {Promise<Object>} - { "Team Name": "logo URL", ... }
  */
-export async function fetchTeamLogos(competitionCode) {
+export async function fetchTeamLogos(competitionCode, apiKey) {
   const url = `https://api.football-data.org/v4/competitions/${competitionCode}/teams`;
 
   try {
     const response = await fetch(url, {
-      headers: { "X-Auth-Token": API_KEY }
+      headers: { "X-Auth-Token": apiKey }
     });
 
     if (!response.ok) {

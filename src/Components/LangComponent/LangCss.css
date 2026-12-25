@@ -1,0 +1,18 @@
+.langSwitch{
+  display: flex;
+  padding: 3px;
+  border-radius: 25px;
+  background: rgba(127, 127, 127, 0.25);
+}
+.langSwitch button{
+  padding: 5px 12px;
+  border: none;
+  border-radius: 25px;
+  background: none;
+  color: inherit;
+}
+.langSwitch button[aria-pressed="true"]{
+  background: white;
+  color: #3b1c9c;
+  font-weight: bold;
+}

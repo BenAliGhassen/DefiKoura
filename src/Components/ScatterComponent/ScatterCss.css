@@ -1,0 +1,10 @@
+.scatter{
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.scatter span{
+  position: absolute;
+  line-height: 0;
+}

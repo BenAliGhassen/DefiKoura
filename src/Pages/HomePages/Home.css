@@ -1,0 +1,20 @@
+.homePage{
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+  color: #1d1440;
+}
+.homePage > *:not(.scatter){
+  position: relative; /* above the scattered icons */
+}
+.homePage .title{
+  color: #1d1440;
+}
+.homePage .version{
+  color: #a86f00;
+}
+@media (max-width: 762px){
+  .homePage > .scatter{
+    opacity: 0.35; /* the texts take the whole width */
+  }
+}

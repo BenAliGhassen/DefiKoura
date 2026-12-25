@@ -13,6 +13,31 @@
     color: white;
 }
 
-.beta{
+.version{
     color: rgb(255, 208, 0);
+}
+[lang="ar"] .title:not([dir="ltr"] *){
+    font-family: 'Segoe UI', Tahoma, 'Geeza Pro', 'Noto Sans Arabic', Arial, sans-serif;
+}
+@media (max-width: 576px){
+  .Logo{
+    position: relative;
+    margin-inline-end: 8px !important;
+  }
+  .Logo .ball{
+    width: 36px;
+    height: 36px;
+    margin-right: 6px;
+  }
+  .Logo .title{
+    font-size: 24px;
+  }
+  .Logo .version{
+    position: absolute; /* under the name: no room beside it */
+    left: 42px;
+    bottom: -10px;
+    font-size: 11px;
+    margin: 0 !important;
+    white-space: nowrap;
+  }
 }

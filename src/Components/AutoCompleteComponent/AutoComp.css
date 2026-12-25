@@ -1,0 +1,26 @@
+.answerForm{
+  display: flex;
+  gap: 12px;
+  width: 460px;
+  max-width: 92%;
+  margin: 0 auto;
+}
+.answerField{
+  flex: 1;
+  min-width: 0;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 4px;
+}
+.answerForm .btnJ{
+  width: 120px;
+}
+
+/* Arabic: the cross that empties the field goes to the left */
+[dir="rtl"] .answerField .MuiAutocomplete-inputRoot{
+  padding-right: 9px !important;
+  padding-left: 39px !important;
+}
+[dir="rtl"] .answerField .MuiAutocomplete-endAdornment{
+  right: auto !important;
+  left: 9px !important;
+}

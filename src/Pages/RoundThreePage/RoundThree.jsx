@@ -1,112 +1,112 @@
-import React, { useEffect, useState } from 'react'
+import React, { useState } from 'react'
 import TimerComp from '../../Components/TimerComponent/TimerComp'
 import TableComp from '../../Components/TableComponent/TableComp'
 import { AgentFamilly } from '../../Questions/Agent'
 import QustionComp from '../../Components/QuestionComponent/QustionComp'
-import AutoComp from '../../Components/AutoCompleteComponent/AutoComp'
-import ButtonComp from '../../Components/ButtonComponent/ButtonComp'
-import { Reponse } from '../../Questions/CheckAnswer'
+import AutoComp, { isFree } from '../../Components/AutoCompleteComponent/AutoComp'
+import { isRight } from '../../Questions/CheckAnswer'
 import { Correct } from '../../Alerts/CorrectAlert'
 import { Faux } from '../../Alerts/FalseAlert'
 import { ScoreHolder } from '../../Components/ScoreHolderComponent/ScoreHolderComp'
 import ScoreComp from '../../Components/ScoreComponent/ScoreComp'
+import TourComp from '../../Components/TourComponent/TourComp'
 import ButtonBack from '../../Components/ButtonComponent/ButtonBackComp'
-import { RiArrowGoBackFill } from "react-icons/ri";
-import { RemoveItems } from '../../Functions/RemoveLocalItems'
+import { getMode } from '../../Data/Modes'
+import { useRound } from '../../Functions/useRound'
+import { useTheme } from '../../Functions/useTheme'
+import { useLang } from '../../Data/Lang'
+import TurnPopup from '../../Components/TurnComponent/TurnPopup'
+
+const SECONDS = 70;
+const NEXT_DELAY = 3700;
+const POPUP_DELAY = 3000;
 
 function RoundThree() {
-
-  const score1 = parseInt(localStorage.getItem("ScoreJ1") || 0);
-  const score2 = parseInt(localStorage.getItem("ScoreJ2") || 0);
+  const { lang, t } = useLang()
+  const mode = getMode().id
+  useTheme(mode)
   const joueur1 = localStorage.getItem("joueur1");
   const joueur2 = localStorage.getItem("joueur2");
 
-  const [scoreJ1, setScoreJ1] = useState(score1);
-  const [scoreJ2, setScoreJ2] = useState(score2);
-
-  const [Qnumber, setQnumber] = useState(0);
+  const [questions] = useState(() => AgentFamilly(mode, lang));
+  const [scoreJ1, setScoreJ1] = useState(() => Number(localStorage.getItem("ScoreJ1")) || 0);
+  const [scoreJ2, setScoreJ2] = useState(() => Number(localStorage.getItem("ScoreJ2")) || 0);
   const [rep, setRep] = useState("");
-  const [ptry, setTry] = useState(0);
-  const [ranking, setRanking] = useState(null);
+  const [isJ1, setIsJ1] = useState(true); // the turn changes after each answer
+  const [found, setFound] = useState([]); // indexes of the answers already given
 
-  const [questions, setQuestions] = useState(AgentFamilly() || []);
-  const [answers, setAnswers] = useState(questions?.[0]?.answers || []);
+  const goNext = () => {
+    setRep("")
+    setFound([])
+    nextQuestion()
+  }
 
-  useEffect(() => {
-    if (questions[Qnumber]) {
-      setAnswers(questions[Qnumber].answers);
+  const { Qnumber, time, finished, pause, isPaused, nextQuestion } = useRound({
+    nbQuestions: questions.length,
+    seconds: SECONDS,
+    sound: false, // the ticking sound lasts 30 seconds only
+    onTimeout: () => {
+      if (pause(NEXT_DELAY, goNext)) Faux("", t.timeUp)
     }
-  }, [Qnumber, questions]);
+  })
+
+  const question = questions[Qnumber]
+
+  const changeTurn = () => {
+    setRep("")
+    setIsJ1(prev => !prev)
+  }
 
   const handleReponse = () => {
-    let Iscorrect = false;
-    let tour = ptry + 1;
-    setTry(prev => prev + 1);
+    if (isPaused()) return // already answered
 
-    answers.forEach((answer, index) => {
-      if (Reponse(answer.answer, rep) === "Correct") {
-        setRanking(index);
-        Iscorrect = true;
-        Correct();
-        if (tour % 2 !== 0) {
-          setScoreJ1(prev => prev + (answer.points / 5) * (Qnumber + 1));
-        } else {
-          setScoreJ2(prev => prev + (answer.points / 5) * (Qnumber + 1));
-        }
-      }
-    });
+    const index = question.answers.findIndex(a => isRight(a, rep, isFree(question.category)))
 
-    if (!Iscorrect) {
-      Faux("yadi chbik");
+    if (index === -1) {
+      pause(POPUP_DELAY, changeTurn)
+      Faux(t.notInTable, t.wrong);
+      return
     }
+
+    if (found.includes(index)) { // no points and same player: try something else
+      pause(POPUP_DELAY, () => setRep(""))
+      Faux(t.another, t.already)
+      return
+    }
+
+    if (isJ1) setScoreJ1(prev => prev + 1)
+    else setScoreJ2(prev => prev + 1)
+
+    const allFound = found.length + 1 === question.answers.length
+    setFound([...found, index])
+    pause(allFound ? NEXT_DELAY : POPUP_DELAY, () => {
+      changeTurn()
+      if (allFound) goNext()
+    })
+    Correct(t.correct)
   };
 
+  if (finished) {
+    return (
+      <div className="gamePage">
+        <ScoreComp final scoreJ1={scoreJ1} scoreJ2={scoreJ2} joueur1={joueur1} joueur2={joueur2} />
+        <ButtonBack />
+      </div>
+    );
+  }
+
   return (
-    <div>
-      {Qnumber < 3 ? (
-        <div>
-          <ScoreHolder home={scoreJ1} away={scoreJ2} />
-
-          <TimerComp
-            Qnumber={0}
-            ptry={0}
-            setRep={setRep}
-            setQnumber={setQnumber}
-            rep={rep}
-            guess={2}
-            timeCount={70}
-          />
-
-          {questions[Qnumber] && (
-            <QustionComp question={questions[Qnumber].question} />
-          )}
-
-          <TableComp
-            rep={answers[ranking || 0]?.answer}
-            rank={ranking}
-            setRanking={setRanking}
-            Qnumber={Qnumber}
-          />
-
-          <AutoComp
-            categ={questions[Qnumber]?.category}
-            setchoix={setRep}
-            rep={rep}
-          />
-
-          <ButtonComp text={"Repondre"} onClick={handleReponse} />
-        </div>
-      ) : (
-        <div>
-            <ScoreComp
-          scoreJ1={scoreJ1}
-          scoreJ2={scoreJ2}
-          joueur1={joueur1}
-          joueur2={joueur2}
-        />
-        <ButtonBack text={<RiArrowGoBackFill />} onClick={RemoveItems} />
-        </div>
-      )}
+    <div className="gamePage">
+      <TurnPopup player={isJ1 ? 1 : 2} name={isJ1 ? joueur1 : joueur2} pause={pause} />
+      <ScoreHolder home={scoreJ1} away={scoreJ2} />
+      <div className="container">
+        <ButtonBack />
+        <TourComp joueur={isJ1 ? joueur1 : joueur2} />
+      </div>
+      <TimerComp time={time} timeCount={SECONDS} />
+      <QustionComp question={question.question} />
+      <TableComp answers={question.answers} found={found} showAll={time === 0} />
+      <AutoComp categ={question.category} setchoix={setRep} rep={rep} onSubmit={handleReponse} />
     </div>
   );
 }

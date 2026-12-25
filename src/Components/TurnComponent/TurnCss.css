@@ -1,0 +1,30 @@
+.turnLayer{
+  position: fixed;
+  inset: 0;
+  z-index: 1500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.45);
+}
+.turnCard{
+  max-width: 100%;
+  padding: 24px 48px;
+  border-radius: 25px;
+  font-size: clamp(26px, 6vw, 44px);
+  font-weight: bold;
+  text-align: center;
+  overflow-wrap: anywhere;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+  animation: turnIn 0.25s ease-out;
+}
+.turn1{ background: #e5383b; color: white; }
+.turn2{ background: #2563eb; color: white; }
+
+@keyframes turnIn{
+  from{ transform: scale(0.8); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce){
+  .turnCard{ animation: none; }
+}

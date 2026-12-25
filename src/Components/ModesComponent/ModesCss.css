@@ -1,0 +1,65 @@
+.modes{
+  max-width: 1080px;
+  margin: 40px auto 90px;
+  padding: 0 16px;
+}
+.modesTitle{
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+.modesRef{
+  width: 68px;
+  height: 111px;
+}
+.modesGrid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 24px;
+}
+.modeBox{
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 400px;
+  padding: 28px 24px;
+  border-radius: 25px;
+  overflow: hidden;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 10px 30px rgba(20, 10, 60, 0.25);
+}
+.mode-football{ background: var(--football); }
+.mode-general{ background: var(--general); }
+.mode-bee{ background: var(--bee); }
+
+.modeBox > *:not(.scatter){
+  position: relative; /* above the scattered icons */
+}
+.modeBox .scatter{
+  color: white;
+  opacity: 0.2;
+}
+.modeBox h2{
+  font-weight: bold;
+}
+.modeBox ol{
+  flex: 1;
+  padding-inline-start: 20px;
+  line-height: 1.6;
+}
+.modePlay{
+  align-self: center;
+  width: 149px;
+  height: 52px;
+  border: none;
+  border-radius: 25px;
+  background: white;
+  color: #1d1440;
+  font-weight: bold;
+}
+.modePlay:hover{
+  background: #ffe89a;
+}
