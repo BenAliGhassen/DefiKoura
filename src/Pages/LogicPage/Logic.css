@@ -1,0 +1,62 @@
+.logicPage{
+  text-align: center;
+  padding-bottom: 40px;
+}
+.levels{
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 16px 0 6px;
+  padding: 0;
+  list-style: none;
+}
+.levels li{
+  width: 34px;
+  height: 34px;
+  line-height: 34px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+  font-weight: bold;
+}
+.levels .levelDone{
+  background: rgba(255, 255, 255, 0.45);
+}
+.levels .levelNow{
+  background: #ffd84d;
+  color: #3d1230;
+  transform: scale(1.2);
+}
+.levelText{
+  margin: 0;
+  font-weight: bold;
+}
+.logicPage .timer{
+  margin-top: 16px !important;
+  margin-bottom: 24px !important;
+}
+.visual{
+  width: fit-content;
+  max-width: calc(100% - 24px);
+  margin: 12px auto 28px;
+  padding: 16px 28px;
+  border-radius: 20px;
+  background: rgba(45, 8, 35, 0.45);
+  font-size: clamp(22px, 5vw, 36px);
+  font-weight: bold;
+  line-height: 1.45;
+}
+.joker{
+  margin-top: 28px;
+  padding: 10px 22px;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  border-radius: 25px;
+  background: transparent;
+  color: white;
+  font-weight: bold;
+}
+.joker:hover:enabled{
+  background: rgba(255, 255, 255, 0.2);
+}
+.joker:disabled{
+  opacity: 0.5;
+}

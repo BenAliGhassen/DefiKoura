@@ -65,6 +65,22 @@ export const TEXTS = {
           'Le premier qui relie ses deux côtés gagne.',
         ],
       },
+      logic: {
+        title: 'Logique',
+        text: 'Pas besoin de culture, juste de logique.',
+        rules: [
+          '8 niveaux, de plus en plus durs : une question chacun par niveau.',
+          'Le niveau 1 vaut 1 point, le niveau 8 vaut 8 points.',
+          'Un joker par joueur pour changer de question.',
+        ],
+      },
+    },
+    logic: {
+      level: (nb, total) => `Niveau ${nb} sur ${total}`,
+      points: nb => (nb === 1 ? '1 point' : `${nb} points`),
+      won: nb => `\u2066+${nb}\u2069`,
+      joker: 'Joker : changer de question',
+      jokerUsed: 'Joker déjà utilisé',
     },
     hive: {
       board: 'La ruche',
@@ -138,6 +154,22 @@ export const TEXTS = {
           'أول من يصل بين جهتيه يفوز.',
         ],
       },
+      logic: {
+        title: 'منطق',
+        text: 'لا تحتاج إلى معلومات، بل إلى المنطق فقط.',
+        rules: [
+          '8 مستويات تزداد صعوبة: سؤال لكل لاعب في كل مستوى.',
+          'المستوى 1 بنقطة واحدة، والمستوى 8 بثماني نقاط.',
+          'جوكر واحد لكل لاعب لتغيير السؤال.',
+        ],
+      },
+    },
+    logic: {
+      level: (nb, total) => `المستوى ${nb} من ${total}`,
+      points: nb => (nb === 1 ? 'نقطة واحدة' : nb === 2 ? 'نقطتان' : `${nb} نقاط`),
+      won: nb => `\u2066+${nb}\u2069`,
+      joker: 'جوكر: تغيير السؤال',
+      jokerUsed: 'استعملت الجوكر',
     },
     hive: {
       board: 'خلية النحل',

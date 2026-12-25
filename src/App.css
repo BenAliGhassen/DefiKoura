@@ -16,3 +16,7 @@
 [dir="rtl"] .mirror{
   transform: scaleX(-1);
 }
+
+.falseText{
+  white-space: pre-line;
+}

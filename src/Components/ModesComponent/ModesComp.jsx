@@ -1,5 +1,5 @@
 import React from 'react'
-import { FaFutbol, FaTrophy, FaGlobeAfrica, FaLightbulb, FaBook, FaAtom, FaQuestion, FaPalette, FaTshirt, FaMedal } from 'react-icons/fa'
+import { FaFutbol, FaTrophy, FaGlobeAfrica, FaLightbulb, FaBook, FaAtom, FaQuestion, FaPalette, FaTshirt, FaMedal, FaBrain, FaPuzzlePiece, FaShapes } from 'react-icons/fa'
 import { GiBee, GiHoneycomb, GiHoneypot, GiWhistle, GiRunningShoe, GiFlowerPot } from 'react-icons/gi'
 import { MODES } from '../../Data/Modes'
 import { useLang } from '../../Data/Lang'
@@ -19,6 +19,10 @@ const SCATTERED = {
   bee: [
     [GiBee, 88, 10, 58, 20], [GiHoneycomb, 64, 8, 36, 0], [GiHoneypot, 91, 38, 44, -10], [GiBee, 8, 46, 34, -25],
     [GiFlowerPot, 88, 66, 42, 8], [GiHoneycomb, 10, 74, 40, 15], [GiBee, 14, 94, 44, 10], [GiHoneycomb, 86, 92, 52, 0],
+  ],
+  logic: [
+    [FaBrain, 88, 10, 56, 10], [FaPuzzlePiece, 64, 7, 32, -14], [FaShapes, 91, 38, 42, 0], [FaLightbulb, 8, 46, 32, -16],
+    [FaPuzzlePiece, 88, 66, 44, 16], [FaQuestion, 10, 74, 32, -14], [FaBrain, 14, 94, 44, -10], [FaShapes, 86, 92, 42, 8],
   ],
 };
 

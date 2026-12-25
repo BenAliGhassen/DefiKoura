@@ -2,6 +2,7 @@
 :root{
   --football: linear-gradient(180deg, #6E5AE0 0%, #7C41F4 12%, #063896 77%);
   --general: linear-gradient(180deg, #0f6fa8 0%, #0b5a94 30%, #0a2a52 85%);
+  --logic: linear-gradient(165deg, #4a1259 0%, #96205f 42%, #cf3f4d 74%, #ee7b30 100%);
   --bee: linear-gradient(165deg, #053d2c 0%, #0b6b45 42%, #4f8a2f 68%, #c9971c 100%);
 }
 body{
@@ -12,4 +13,5 @@ body{
 }
 body[data-theme="home"]{ background: white; }
 body[data-theme="general"]{ background: var(--general) no-repeat; }
+body[data-theme="logic"]{ background: var(--logic) no-repeat; }
 body[data-theme="bee"]{ background: var(--bee) no-repeat; }

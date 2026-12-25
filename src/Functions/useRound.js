@@ -40,8 +40,10 @@ export function useRound({ nbQuestions, seconds, sound = true, enabled = true, o
   // Ticking sound: it follows the countdown and stops with it
   useEffect(() => {
     if (!running || !sound) return;
-    Play(SOUND_SECONDS - timeRef.current);
-    return () => Stop();
+    // With more time than the sound, it waits for the last 30 seconds
+    const wait = Math.max(timeRef.current - SOUND_SECONDS, 0) * 1000;
+    const start = setTimeout(() => Play(Math.max(SOUND_SECONDS - timeRef.current, 0)), wait);
+    return () => { clearTimeout(start); Stop(); };
   }, [running, Qnumber, sound]);
 
   useEffect(() => {
@@ -69,13 +71,14 @@ export function useRound({ nbQuestions, seconds, sound = true, enabled = true, o
 
   const isPaused = useCallback(() => pausedRef.current, []);
 
-  const nextQuestion = useCallback(() => {
+  // nextSeconds: when the next question does not have the same time
+  const nextQuestion = useCallback((nextSeconds = seconds) => {
     setQnumber(prev => prev + 1);
-    setTime(seconds);
+    setTime(nextSeconds);
   }, [seconds]);
 
-  const addTime = useCallback((extra) => {
-    setTime(prev => Math.min(prev + extra, seconds));
+  const addTime = useCallback((extra, max = seconds) => {
+    setTime(prev => Math.min(prev + extra, max));
   }, [seconds]);
 
   return { Qnumber, time, finished, pause, isPaused, nextQuestion, addTime };

@@ -1,5 +1,5 @@
 .modes{
-  max-width: 1080px;
+  max-width: 1320px;
   margin: 40px auto 90px;
   padding: 0 16px;
 }
@@ -16,8 +16,15 @@
 }
 .modesGrid{
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  grid-template-columns: repeat(4, 1fr);
   gap: 24px;
+}
+@media (max-width: 1150px){
+  .modes{ max-width: 760px; }
+  .modesGrid{ grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 620px){
+  .modesGrid{ grid-template-columns: 1fr; }
 }
 .modeBox{
   position: relative;
@@ -33,6 +40,7 @@
 }
 .mode-football{ background: var(--football); }
 .mode-general{ background: var(--general); }
+.mode-logic{ background: var(--logic); }
 .mode-bee{ background: var(--bee); }
 
 .modeBox > *:not(.scatter){

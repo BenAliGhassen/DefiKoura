@@ -10,6 +10,7 @@ import openQuizz from './OpenQuizz.json'; // OpenQuizzDB, CC BY-SA 4.0
 import tunisia from './Tunisia.json';
 import { normalizeString } from '../Functions/normalize';
 import { withoutArticle } from './CheckAnswer';
+import logicQuestions from './Logic.json';
 import { hasArabic, nameIn } from '../Data/Names';
 import carrers from '../Data/Carrers.json';
 
@@ -87,6 +88,12 @@ export const AgentCarrer = (mode, lang) => {
   const list = lang === 'ar' ? all.filter(item => item.ar || hasArabic(item.answer)) : all
   return ask(list, NB_ROUND_TWO, lang)
 }
+
+// Logic: for each level, one question per player, then one spare question per player (joker)
+export const NB_LEVELS = 8
+export const AgentLogic = (lang) =>
+  Array.from({ length: NB_LEVELS }, (_, i) =>
+    ask(inLang(logicQuestions, lang).filter(({ level }) => level === i + 1), 4, lang))
 
 // "Tour Eiffel" -> "T _ _ _   E _ _ _ _ L": the first letter of each word and the last letter
 const hintOf = answer => {

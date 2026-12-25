@@ -7,6 +7,7 @@ export const Correct = (title) => {
     title,
     icon: "success",
     background: 'rgba(0, 0, 0, 0)',
+    backdrop: 'rgba(0, 0, 0, 0.78)', // dark enough to read the text over the page
     color: 'white',
     timer: 3000,
     showConfirmButton: false,
